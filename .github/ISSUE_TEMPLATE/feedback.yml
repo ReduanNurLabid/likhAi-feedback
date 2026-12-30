@@ -1,0 +1,29 @@
+name: Feedback
+description: Something broken, confusing, missing or good
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this. Please leave out names, roll numbers and anything else private, also in screenshots.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what would you like?
+      description: You can paste a screenshot here. If an answer came out wrong, paste its text too.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where was it?
+      options: [Setting up my handwriting, Pasting an answer, The written pages, Changing a page, PDF, Somewhere else]
+  - type: dropdown
+    id: like
+    attributes:
+      label: How much does it look like your handwriting?
+      options: ["1, not at all", "2", "3", "4", "5, just like mine", "I used a ready-made one"]
+  - type: input
+    id: device
+    attributes:
+      label: Your device and browser
+      placeholder: Android phone, Chrome
